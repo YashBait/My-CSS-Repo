@@ -1,0 +1,38 @@
+*{margin: 0; padding: 0;}
+
+#container{
+    border: black solid;
+    height: 400px;
+    width: 500px;
+    background-color: cyan;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+    border: black solid;
+}
+
+#box1{
+    background-color: red;
+}
+
+#box2{
+    background-color: blue;
+}
+
+#box3{
+    background-color: green;
+}
+
+#container1{
+    border: black solid;
+    height: 400px;
+    width: 500px;
+    background-color: cyan;
+    display: flex;
+    flex-wrap: wrap-reverse;
+}

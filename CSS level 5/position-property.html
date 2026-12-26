@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position property</title>
+    <style>
+        * {margin: 0; padding: 0;}
+
+        .b{
+            height: 50px;
+            width: 50px;
+            background-color: red;
+            margin: 5px;
+        }
+
+/*static always stays at its location, it dosent change its location, in static position you cant define its position*/
+        #box1{
+            position: static;
+        }
+
+/*it is also like static position, but we can change its position*/
+        #box2{
+            position: relative;
+            top: 10px;
+            left: 50px;
+        }
+
+/*its position start at the top left corner of the page, it was place top of the page content, for e.g. if a page is full of text and we define this tag its was palced up on that text*/
+        #box3{
+            position: absolute;
+            top: 100px;
+            left: 200px;
+        }
+
+/*its is also like absolute position its position is fixes on the page, if we scroll the page than also its will stay on the same position, for e.g. a website have a whatsapp logo on its page no matter how much we scroll whatapp icon stays on the same position on the screen  */
+        #box4{
+            position: fixed;
+            top: 200px;
+            left: 200px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box1" class="b">static</div>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Perspiciatis, esse! Dolores itaque, laboriosam laudantium voluptatum vero corrupti eum, nesciunt tenetur perspiciatis eos eius praesentium consequatur quis cupiditate excepturi dolorum animi? Lorem ipsum dolor sit, amet consectetur adipisicing elit. Adipisci molestias saepe consequatur exercitationem perspiciatis deserunt similique eos, ipsum cum! Molestiae laboriosam quibusdam officia molestias, quae iusto quos praesentium, quas consequatur, quia similique animi delectus natus quam ut veniam fuga necessitatibus quaerat non rerum id quo? Non nulla in molestias ut ex dolorem soluta alias nobis explicabo magnam accusamus, quod quis libero! Aperiam reiciendis, tempore dicta consequatur veritatis alias aut rerum veniam distinctio repellendus, cum quasi neque omnis expedita hic cupiditate nemo doloribus optio, vel reprehenderit. Sint unde tempora nam adipisci minus nesciunt, ullam vel, pariatur aliquam, dolore quos neque sequi?</p>
+    <div id="box2" class="b">relative</div>
+    <div id="box3" class="b">absolute</div>
+    <div id="box4" class="b">fixed</div>
+</body>
+</html>

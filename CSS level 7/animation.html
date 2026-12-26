@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        .box{
+            height: 70px;
+            width: 70px;
+            border: 2px black solid;
+            border-radius: 5px;
+            padding: 10px;
+            background-color: greenyellow;
+            position: relative;
+        }
+
+        #box1{
+            animation-name: animate;
+            animation-duration: 3s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 0s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+
+        #box2{
+            animation-name: animate2;
+            animation-duration: 3s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 0s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+
+/*from(left 10px) to(left 400px) means the animation should start from left 10px to left 400px, the animations hould occured between this define direction */
+        @keyframes animate {
+            from{left: 10px;}
+            to{left: 400px}
+        }
+
+        @keyframes animate2 {
+            0% {left: 0px; top: 0px;}
+            25% {left: 100px; top: 100px;}
+            50% {left: 200px; top: 20px;}
+            75% {left: 300px; top: 100px;}
+            100% {left: 400px; top: 0px;} 
+        }
+    </style>
+</head>
+<body>
+    <div id="box1" class="box">Animation</div>
+    <hr>
+    <div id="box2" class="box">Animation2</div>
+</body>
+</html>

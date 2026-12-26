@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Classes</title>
+    <style>
+            .pseudo{
+            height: 20px;
+            width: 60px;
+            background-color: royalblue;
+            border: 2px solid black;
+            border-radius: 5px;
+
+/*This all are Tansition function*/
+            transition-property: all;
+            transition-duration: 1s;
+            transition-timing-function: ease-in-out;
+            transition-delay: 0s;
+        }
+
+        .pseudo:hover{
+            height: 23px;
+            width: 64px;
+            background-color: rgb(10, 30, 92);
+        }
+
+        .pseudo:active{
+            height: 23px;
+            width: 64px;
+            background-color: gray;
+        }
+    </style>
+</head>
+<body>
+    <button class="pseudo">submit</button>
+</body>
+</html>

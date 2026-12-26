@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transform Rotate</title>
+    <style>
+        .box{
+            height: 70px;
+            width: 70px;
+            border: 2px solid black;
+            border-radius: 5px;
+            position: relative;
+            left: 15px;
+            transition-duration: 1s;
+            transition-timing-function: ease-in-out;
+        }
+
+        #box1{ background-color: aqua;}
+        #box1:hover{transform:rotate(45deg);}
+        
+        #box2{background-color: olive;}
+        #box2:hover{transform: scale(2);}
+
+        #box3{background-color: orange;}
+        #box3:hover{transform:translate(50px);}
+
+        #box4{background-color: mediumspringgreen;}
+        #box4:hover{transform:translate(50px, 50px);}
+
+        #box5{background-color: rgb(108, 0, 250);}
+        #box5:hover{transform:skew(45deg);}
+    </style>
+</head>
+<body>
+    <div id="box1" class="box">rotate</div>
+    <hr>
+    <div id="box2" class="box">scale</div>
+    <hr>
+    <div id="box3" class="box">translate 50px</div>
+    <div id="box4" class="box">translate 50px 50px</div>
+    <hr>
+    <div id="box5" class="box">skew</div>
+</body>
+</html>

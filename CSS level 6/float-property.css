@@ -1,0 +1,25 @@
+*{margin: 0; padding: 0;}
+
+#container{
+    background-color: aqua;
+    border: black solid ;
+    height: 112px;
+    width: 469px;
+}
+
+.box{
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+    display: inline-block;
+}
+
+.box1{
+    background-color: red;
+    float: right;
+}
+
+.box2{
+    background-color: blue;
+    float: left;
+}
